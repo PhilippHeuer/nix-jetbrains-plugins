@@ -301,9 +301,9 @@
       "rust-rover",
       "webstorm"
     ],
-    "version": "2.4.2",
-    "url": "https://plugins.jetbrains.com/files/23451/1133991/fuzzier-2.4.2.zip",
-    "hash": "sha256-p88EmQSrn3cu7ymoq70T+pZJIv8SYTQYm7cZf6OBp0Q="
+    "version": "2.4.3",
+    "url": "https://plugins.jetbrains.com/files/23451/1229669/fuzzier-2.4.3.zip",
+    "hash": "sha256-oxaUnA1u7TXeHEYAZ04rIqv36HaoLmutsx+OBg/Zhg0="
   },
   "26104": {
     "id": 26104,
