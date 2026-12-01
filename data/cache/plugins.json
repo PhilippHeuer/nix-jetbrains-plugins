@@ -174,28 +174,6 @@
     "url": "https://plugins.jetbrains.com/files/15075/1207368/JPA_Buddy-263.7307.112.zip",
     "hash": "sha256-7xDhOIiNbrRBlnkx0CY2MQ663FlfDxs5Emw9/7PEO8k="
   },
-  "17718": {
-    "id": 17718,
-    "key": "com.github.copilot",
-    "name": "GitHub Copilot - Your AI Pair Programmer",
-    "compatible": [
-      "clion",
-      "datagrip",
-      "dataspell",
-      "goland",
-      "idea",
-      "mps",
-      "phpstorm",
-      "pycharm",
-      "rider",
-      "ruby-mine",
-      "rust-rover",
-      "webstorm"
-    ],
-    "version": "1.21.1-261-linux-arm64",
-    "url": "https://plugins.jetbrains.com/files/17718/1221876/github-copilot-intellij-1.21.1-261-linux-arm64.zip",
-    "hash": "sha256-PRKIQ2KwKo6tl0tfl7HBHE8MlwK9QT4rbu0vKZUuDgc="
-  },
   "18141": {
     "id": 18141,
     "key": "com.github.jmorjsm.rosepineintellij",
@@ -257,9 +235,9 @@
       "rust-rover",
       "webstorm"
     ],
-    "version": "263.8311.111",
-    "url": "https://plugins.jetbrains.com/files/22282/1229342/ml-llm-263.8311.111.zip",
-    "hash": "sha256-nxzGFdmgc3XEq5Zl5V+QOXFmEPt5Uvr7lqCFD2d4NIE="
+    "version": "263.8311.121",
+    "url": "https://plugins.jetbrains.com/files/22282/1230370/ml-llm-263.8311.121.zip",
+    "hash": "sha256-dBN4NX0gmD3RHhWwtuCuWZJZCWFJ1Jy/Nn4BrH4dEtw="
   },
   "23029": {
     "id": 23029,
