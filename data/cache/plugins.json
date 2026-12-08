@@ -48,9 +48,9 @@
       "ruby-mine",
       "webstorm"
     ],
-    "version": "13.3.0.95473",
-    "url": "https://plugins.jetbrains.com/files/7973/1225270/sonarlint-intellij-13.3.0.95473.zip",
-    "hash": "sha256-NJxZ/4TdJszL10vTfrQjAVxAfVTGf04G+eUqUlvGPtE="
+    "version": "13.4.0.95582",
+    "url": "https://plugins.jetbrains.com/files/7973/1233523/sonarlint-intellij-13.4.0.95582.zip",
+    "hash": "sha256-yg9fmAZ6BPqDbXkgGTZcKlyUx/u1S8cc4488gdNOQLs="
   },
   "8575": {
     "id": 8575,
@@ -235,9 +235,9 @@
       "rust-rover",
       "webstorm"
     ],
-    "version": "263.8311.197",
-    "url": "https://plugins.jetbrains.com/files/22282/1232303/ml-llm-263.8311.197.zip",
-    "hash": "sha256-Wh43KPWUM32xPXNZOVypiwsiNCHSXYRU1e/cX08WoAA="
+    "version": "263.8311.214",
+    "url": "https://plugins.jetbrains.com/files/22282/1233863/ml-llm-263.8311.214.zip",
+    "hash": "sha256-dR9s3LWQJ7rbTxU9dumh816+IILlJfdxqNL0duXQvxk="
   },
   "23029": {
     "id": 23029,
